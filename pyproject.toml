@@ -1,0 +1,14 @@
+[project]
+name = "pyembpack"
+version = "0.1.0"
+description = "Tools for extracting and repacking .emb files"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+pyembpack = "cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
